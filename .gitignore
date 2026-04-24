@@ -1,0 +1,21 @@
+## .NET
+bin/
+obj/
+out/
+artifacts/
+*.user
+*.suo
+*.nupkg
+*.snupkg
+.vs/
+.vscode/
+.idea/
+*.DotSettings.user
+
+## macOS
+.DS_Store
+
+## Local secrets — never commit
+*.env
+nuget.config.local
+.nuget-api-key
