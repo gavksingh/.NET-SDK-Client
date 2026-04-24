@@ -1,9 +1,9 @@
 # GavK.LiteLLM.Client
 
-**Links:** [📦 NuGet](https://www.nuget.org/packages/GavK.LiteLLM.Client) · [🐙 GitHub](https://github.com/gavksingh/.NET-SDK-Client) · Install: `dotnet add package GavK.LiteLLM.Client`
-
-[![NuGet](https://img.shields.io/nuget/v/GavK.LiteLLM.Client.svg)](https://www.nuget.org/packages/GavK.LiteLLM.Client)
-[![NuGet Downloads](https://img.shields.io/nuget/dt/GavK.LiteLLM.Client.svg)](https://www.nuget.org/packages/GavK.LiteLLM.Client)
+[![NuGet](https://img.shields.io/nuget/v/GavK.LiteLLM.Client.svg?label=NuGet)](https://www.nuget.org/packages/GavK.LiteLLM.Client)
+[![NuGet Downloads](https://img.shields.io/nuget/dt/GavK.LiteLLM.Client.svg?label=downloads)](https://www.nuget.org/packages/GavK.LiteLLM.Client)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![.NET](https://img.shields.io/badge/.NET-8.0%20%7C%20Standard%202.1-512BD4)](#)
 
 A tiny, typed **.NET client SDK** for [LiteLLM](https://github.com/BerriAI/litellm)'s proxy and **MCP gateway**. Gives C# developers:
 
@@ -13,12 +13,37 @@ A tiny, typed **.NET client SDK** for [LiteLLM](https://github.com/BerriAI/litel
 - 🔌 Bring your own `HttpClient` (DI-friendly) or let the SDK create one.
 - 📦 Targets **.NET 8** and **.NET Standard 2.1**.
 
+## 🔗 Live Links
+
+| Resource | URL |
+|---|---|
+| 📦 **NuGet package** | <https://www.nuget.org/packages/GavK.LiteLLM.Client> |
+| 📌 **Latest version (0.1.0)** | <https://www.nuget.org/packages/GavK.LiteLLM.Client/0.1.0> |
+| 🐙 **GitHub repository** | <https://github.com/gavksingh/.NET-SDK-Client> |
+| 🐛 **Issues / bug reports** | <https://github.com/gavksingh/.NET-SDK-Client/issues> |
+| 📝 **Releases & changelog** | <https://github.com/gavksingh/.NET-SDK-Client/releases> |
+| ⬇️ **Download `.nupkg` directly** | <https://www.nuget.org/api/v2/package/GavK.LiteLLM.Client/0.1.0> |
+| 🧭 **NuGet v3 flat-container (JSON)** | <https://api.nuget.org/v3-flatcontainer/gavk.litellm.client/index.json> |
+| 🔌 **LiteLLM (upstream project)** | <https://github.com/BerriAI/litellm> |
+
 ---
 
 ## Install
 
 ```bash
 dotnet add package GavK.LiteLLM.Client
+```
+
+Or via the Visual Studio Package Manager console:
+
+```powershell
+Install-Package GavK.LiteLLM.Client
+```
+
+Or add directly to your `.csproj`:
+
+```xml
+<PackageReference Include="GavK.LiteLLM.Client" Version="0.1.0" />
 ```
 
 ## Quickstart
