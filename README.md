@@ -1,5 +1,7 @@
 # GavK.LiteLLM.Client
 
+**Links:** [📦 NuGet](https://www.nuget.org/packages/GavK.LiteLLM.Client) · [🐙 GitHub](https://github.com/gavksingh/.NET-SDK-Client) · Install: `dotnet add package GavK.LiteLLM.Client`
+
 [![NuGet](https://img.shields.io/nuget/v/GavK.LiteLLM.Client.svg)](https://www.nuget.org/packages/GavK.LiteLLM.Client)
 [![NuGet Downloads](https://img.shields.io/nuget/dt/GavK.LiteLLM.Client.svg)](https://www.nuget.org/packages/GavK.LiteLLM.Client)
 
